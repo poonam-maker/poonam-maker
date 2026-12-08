@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Poonam
 
-<!--
-**poonam-maker/poonam-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a marketer who builds my own tools. I run paid social and lead generation for franchise retail brands in Vancouver, and I built [catcheverylead.app](https://catcheverylead.app) to fix a problem I kept seeing: leads that never get a follow-up.
 
-Here are some ideas to get you started:
+**What I work on**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Meta and Google Ads for multi-location franchise brands
+- Lead capture and follow-up automation (Zapier, CRMs, booking tools)
+- Reporting that ties ad spend back to real sales
+
+**Recent numbers (franchise retail, Meta + Google)**
+
+- 15M reach and 44.7M impressions at a $1.98 average CPM
+
+**Building**
+
+- catcheverylead.app: a missed-lead follow-up SaaS (TypeScript)
+
+**Learning:** web development (The Odin Project) and French
+
+Reach me through [catcheverylead.app](https://catcheverylead.app).
