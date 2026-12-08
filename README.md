@@ -15,6 +15,7 @@ I'm a marketer who builds my own tools. I run paid social and lead generation fo
 **Building**
 
 - catcheverylead.app: a missed-lead follow-up SaaS (TypeScript)
+- ReelForge: a video editing app I'm building with Claude Code to cut and repurpose my own short-form content. I use it on my own videos, so every gap I hit becomes the next feature.
 
 **Learning:** web development (The Odin Project) and French
 
